@@ -7,8 +7,7 @@ Studying BSc Data Science, L6 Apprenticeship
 
 ### Work Experience
 Supply Chain Analytics Manager @ CRC Evans
-- Project 1
-- Project 2
+- Data Science Project - “Predicting Delivery Performance and Identifying Drivers of Late Deliveries Using the DataCo Supply Chain Dataset”
 
 ### Projects
 Link to [project](https://github.com/AXJAS/knapsack_problem/)
